@@ -2,7 +2,7 @@
 
 A retail sales dashboard for an Indian e-commerce store. It shows revenue, orders, average order value and the cancel/return rate, a monthly revenue chart, revenue by category and the top cities. An orders page lets you search, filter, sort and page through orders, and add, edit or delete them through a validated form.
 
-**Live demo:** _added after the first deploy (GitHub Pages)_
+**Live demo:** https://ashutoshpanda022.github.io/salespulse/
 
 ## Features
 
